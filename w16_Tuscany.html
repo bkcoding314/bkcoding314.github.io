@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+    <head>
+        <meta charset="UTF-8"/>
+        <title>Home</title>
+        <link type="text/css" rel="stylesheet" href="w16_Tuscany.css" />
+        <script type="text/javascript">
+        function hide(id) {
+            document.getElementById(id).style.display = "none";
+        }
+
+        function show(id) {
+            document.getElementById(id).style.display = "block";
+        }
+        </script>
+    </head>
+    <!-- Title and Information-->
+    <body>
+        <h1>
+        A Taste of Tuscany
+    </h1>
+    <h2>
+        Italian Restuarant
+    </h2>
+    <p>234 Arezzo Avenue</br>
+    Sherwood Park</br></p>
+                  
+    <!-- Image -->
+    <a href="https://free-images.com/display/italian_restaurant_elegant_painting.html"/>
+        <img src="https://free-images.com/lg/6079/italian_restaurant_elegant_painting.jpg"
+    alt= "Italian Restaurant" width="360" height="200"/></a></br>
+    <!-- List and link to specials page -->
+        <ul>
+            <li>Fine Italian Dining</li>
+            <li>Licsenced</li>
+            <li>Banquet Room</li>
+            <li>Open Daily Until 11 pm</li>
+            <li>Eat In, Take Out, Delivery</li>
+            <li>Call 780.555.1234</li>
+        </ul>
+
+        <article id="specials">
+        <h1>
+        <i>Today's Special</i>
+    </h1>
+    <i>Valigette</i> (Beef Rolls)</br>
+    $ 14.95
+    </br>
+
+    <!-- Images -->
+    <a href="https://free-images.com/display/pasta_orichetti_pasta_broccoli.html"/>
+        <img src="https://free-images.com/lg/3333/pasta_orichetti_pasta_broccoli.jpg"
+    alt= "Italian Food: Pasta" width="360" height="200"/></a></br>
+
+    
+    <!-- Menu -->
+    Includes any two of:
+        <ol><i>
+        <li>Pasta e Fagioli</li>        
+        <li>Ravioli Nudi</li> 
+        <li>Fettunta</li>       
+        <li>Crostini con Salsiccia</li>        
+        <li>Ribollita</li></i></ol>
+        <button type="button" onclick="hide('specials')">Close</button>
+        </article>
+
+        <button type="button" onclick="show('specials')">Show Daily Specials</button>
+    </body>
+</html>
